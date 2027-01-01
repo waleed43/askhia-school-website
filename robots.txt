@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waleed43.github.io/askhia-school-website/sitemap.xml

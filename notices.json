@@ -1,0 +1,25 @@
+{
+  "notices": [
+    {
+      "title": "Sample: Admission enquiries",
+      "body": "Sample notice. Replace this text with the current admission announcement, including the academic year, before publishing.",
+      "category": "Admissions",
+      "date": "",
+      "sample": true
+    },
+    {
+      "title": "Sample: Parent-teacher meeting",
+      "body": "Sample notice. Replace this text with the details of the next parent-teacher meeting.",
+      "category": "Parents",
+      "date": "",
+      "sample": true
+    },
+    {
+      "title": "Sample: Upcoming school event",
+      "body": "Sample notice. Replace this text with news about an upcoming school event or activity.",
+      "category": "Events",
+      "date": "",
+      "sample": true
+    }
+  ]
+}
