@@ -19,7 +19,7 @@
     document.addEventListener('click', function (e) {
       if (toggle.getAttribute('aria-expanded') === 'true' && !nav.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
     });
-    var mq = window.matchMedia('(min-width: 1360px)');
+    var mq = window.matchMedia('(min-width: 1500px)');
     var onChange = function () { if (mq.matches) setOpen(false); };
     if (mq.addEventListener) mq.addEventListener('change', onChange);
   }
